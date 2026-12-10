@@ -82,9 +82,6 @@ export function Notifications() {
           ))}
         </div>
       )}
-      <p className="small muted" style={{ marginTop: 16 }}>
-        V ostrej verzii príde rovnaká správa aj e-mailom. V tomto prototype sa e-maily len zapisujú do databázy (tabuľka <code>email_outbox</code>).
-      </p>
     </>
   );
 }
